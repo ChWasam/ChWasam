@@ -36,7 +36,7 @@ Cloud-native streaming data pipeline deployed on NERC OpenShift.
 - Integrated Kafka, NiFi, Spark, and TimescaleDB.
 - Implemented data quality monitoring and Slack alerting.
 
-### PharmaHelp — AI Agent Security
+### PharmaHelp | AI Agent Security
 
 A pharmaceutical research assistant built to investigate context poisoning and security vulnerabilities in LLM agents.
 
@@ -44,7 +44,7 @@ A pharmaceutical research assistant built to investigate context poisoning and s
 - Built using LangGraph, LangChain, ChromaDB, and MCP.
 - Demonstrated context poisoning attacks and defensive filtering.
 
-### Online Mart — Event-Driven Microservices
+### Online Mart | Event-Driven Microservices
 
 An event-driven backend built with Python, FastAPI, Apache Kafka, PostgreSQL, and Docker Compose.
 
@@ -65,7 +65,7 @@ An event-driven backend built with Python, FastAPI, Apache Kafka, PostgreSQL, an
 ## Certifications
 
 - NVIDIA-Certified Associate: AI Infrastructure and Operations
-- Introduction to LangGraph — LangChain Academy
+- Introduction to LangGraph (LangChain Academy)
 
 ## Education
 
