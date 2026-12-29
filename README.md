@@ -73,7 +73,7 @@ An event-driven backend built with Python, FastAPI, Apache Kafka, PostgreSQL, an
 Master of Science in Data Science | Expected May 2027
 
 **Air University**  
-Bachelor of Science in Electrical Engineering
+Bachelor of Engineering in Electrical Engineering
 
 ## Connect
 
